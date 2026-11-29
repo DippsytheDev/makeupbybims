@@ -19,7 +19,7 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center top;
+  object-position: center 35%;
 }
 
 .hero-overlay {
@@ -126,19 +126,19 @@
 
 @media screen and (min-width: 769px) and (max-width: 1024px) {
   .hero-background img {
-    object-position: center top;
+    object-position: center 35%;
   }
 }
 
 @media screen and (min-width: 1025px) and (max-width: 1440px) {
   .hero-background img {
-    object-position: center top;
+    object-position: center 35%;
   }
 }
 
 @media screen and (min-width: 1441px) {
   .hero-background img {
-    object-position: center top;
+    object-position: center 35%;
   }
 }
 
@@ -148,7 +148,7 @@
   }
 
   .hero-background img {
-    object-position: center top;
+    object-position: center 35%;
   }
 
   .hero-heading {
