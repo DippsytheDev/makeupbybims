@@ -36,7 +36,7 @@ const About = () => {
         </div>
 
         <div className="about-image-right">
-          <img src="/Images/img47.jpg" alt="Bims - Makeup Artist" />
+          <img src="/Images/img49.jpg" alt="Bims - Makeup Artist" />
         </div>
       </div>
 
