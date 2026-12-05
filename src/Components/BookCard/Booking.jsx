@@ -82,6 +82,11 @@ const Booking = ({
       return false; // Block these specific dates
     }
 
+    // Block December 2026 through the end of January 2027
+    if (dateString >= "2026-12-01" && dateString <= "2027-01-31") {
+      return false;
+    }
+
     // From October 1, 2026 onwards, all days are available (except specific blocked dates)
     if (moment(date).isSameOrAfter(octoberFirst2026)) {
       return true;
